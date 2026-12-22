@@ -3,7 +3,8 @@
   "name": "nuxt-web-bundle-playground-v5",
   "type": "module",
   "devDependencies": {
-    "nuxt": "npm:nuxt-nightly@5x",
+    "nitro": "^3.0.261221-rc",
+    "nuxt": "^5.0.0-alpha.0",
     "nuxt-web-bundle": "latest"
   }
 }
