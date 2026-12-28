@@ -277,7 +277,7 @@ importers:
   playground-v5:
     devDependencies:
       nitro:
-        specifier: ^3.0.261221-rc
+        specifier: 3.0.261221-rc
         version: 3.0.261221-rc
       nuxt:
         specifier: 5.0.0-alpha.0
